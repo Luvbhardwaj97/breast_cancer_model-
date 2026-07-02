@@ -1,0 +1,2 @@
+Patient Name,Age,Gender,Breast Side,Prediction,Probability (%),Risk Level,Date
+xbvb,55,Female,Left Breast,Malignant (Cancer Detected),92.0,High,02-07-2026 11:06
